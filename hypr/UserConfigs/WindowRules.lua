@@ -215,6 +215,7 @@ hl.window_rule({
         class = "^(steam_app_).*$",
     },
     confine_pointer = true,
+    stay_focused = true, -- keep focus when clicking over floating windows (e.g. PiP)
 })
 
 hl.window_rule({
@@ -223,6 +224,7 @@ hl.window_rule({
         class = "^(hl2_linux|cstrike_linux64|csgo_linux64|portal2_linux|left4dead2_linux)$",
     },
     confine_pointer = true,
+    stay_focused = true, -- keep focus when clicking over floating windows (e.g. PiP)
 })
 
 hl.workspace_rule({
